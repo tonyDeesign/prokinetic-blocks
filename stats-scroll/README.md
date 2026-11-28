@@ -9,6 +9,8 @@ Full-height stats cards with 12 interactive charts. They page on springs, and a 
 
 **iOS 17+ · macOS 14+ · SwiftUI only · one file** (build with Xcode 26 or later)
 
+▶ **Watch it in 4K, light and dark:** [prokinetic.app/blocks/stats-scroll](https://prokinetic.app/blocks/stats-scroll)
+
 ## What it does
 
 - **Pages on springs.** The leaving card tips back, shrinks, blurs and flies out at the edge while the next one arrives from the other side. The card under your finger follows it, and a fling lands where UIScrollView's deceleration says it would.
@@ -56,7 +58,7 @@ StatsScroll(cards: cards,
 
 This motion was tuned in [ProKinetic](https://prokinetic.app) Tuner, a live editor for SwiftUI motion on the Mac. In Tuner the block opens on a canvas with a dial for every value below, 60 in all. Drag a dial and the cards respond as you drag. When it feels right, **Copy Swift** writes your values into `Tuning` as the new defaults, so the file you paste is the file you tuned.
 
-Opening blocks straight from ProKinetic's Library is coming in the next release. [Install ProKinetic](https://prokinetic.app/install)
+In ProKinetic 0.10 or later, open it from the Library (View ▸ Library, ⇧⌘L), or with Open in ProKinetic on [its page](https://prokinetic.app/blocks/stats-scroll). [Install or update ProKinetic](https://prokinetic.app/install)
 
 ### In code
 

@@ -4,6 +4,8 @@ Drop-in SwiftUI interactions with the motion already tuned. Each block is a sing
 
 ## Blocks
 
+See them in motion, in 4K, at [prokinetic.app/blocks](https://prokinetic.app/blocks).
+
 | | Block | |
 | --- | --- | --- |
 | <a href="stats-scroll"><img src="stats-scroll/media/stats-scroll-light.jpg" width="120" alt="Stats Scroll"></a> | **[Stats Scroll](stats-scroll)**<br>Full-height stats cards with 12 interactive charts. They page on springs, and a floating glass window of thumbnails lets you scrub through them. | iOS 17+<br>macOS 14+ |
@@ -17,7 +19,7 @@ Drop-in SwiftUI interactions with the motion already tuned. Each block is a sing
 
 ## Tune a block in ProKinetic
 
-[ProKinetic](https://prokinetic.app) Tuner is a live editor for SwiftUI motion on the Mac. A block opens on its canvas with a dial for every `Tuning` field, so you drag and watch it respond. Copy Swift then writes your values back in as the defaults. Opening blocks straight from ProKinetic's Library is coming in the next release.
+[ProKinetic](https://prokinetic.app) Tuner is a live editor for SwiftUI motion on the Mac. A block opens on its canvas with a dial for every `Tuning` field, so you drag and watch it respond. Copy Swift then writes your values back in as the defaults. In ProKinetic 0.10 or later, View ▸ Library (⇧⌘L) opens any block in Tuner.
 
 ```bash
 curl -fsSL https://prokinetic.app/install.sh | bash
